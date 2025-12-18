@@ -1,0 +1,143 @@
+@media(max-width:768px){
+
+    
+
+    .nav-links{
+        display: none;
+    }
+    .content button{
+        width: 40%;
+        height:60px;
+        /* font-size:20px;
+        border-radius: 10px; */
+    }
+
+    .nav-options{
+        display: none;
+    }
+
+    #second-nav{
+        display: flex;
+        justify-self: start;
+        width: 100%;
+        height: auto;
+    }
+
+    .nav-1{
+        width: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+    }
+
+ 
+    .nav-3{
+        width: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav-3 ul {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        list-style: none;
+
+    }
+
+    
+    .nav-3 ul li img{
+        width: 40%;
+    }
+
+    .nav-3 ul li button{
+        width: 150px;
+        height: 50px;
+        border-radius: 4px;
+        background-color: rgb(89, 89, 193);
+        color: white;
+        border: none;
+    }
+
+    .main{
+        width: 100%;
+        height: 100vh;
+        
+    }
+    .content h1{
+        width: 60%;
+        font-size: 30px;
+    }
+    .content p{
+        width:50%;
+        
+    }
+    .content button{
+        width:200px ;
+        height:60%;
+    }
+
+    .content{
+        width: 100%;
+        height: auto;
+    }
+
+    .btn-con{
+        width: 100%;
+        height: auto;
+    }
+
+    .btn-con button{
+        width: 200px;
+        margin-left: 23px;
+    }
+    .main2{
+        width: 100%;
+        height: auto;
+
+    }
+    .content button{
+        width: 25%;
+        height: 60px;
+
+    }
+    .content{
+        width: 100%;
+        height: auto;
+
+    }
+    .last-con{
+        width: 100%;
+        height: auto;
+
+    }
+    .text-sec{
+        width: 100%;
+        height: auto;
+
+    }
+    .text-sec h1{
+        font-size: 35px;
+    }
+    .text-sec p{
+        width: 100%;
+        height: auto;
+        font-size: 15px;
+        padding-bottom: 15px;
+        
+
+
+    }
+    .image-sec{
+        width: 100%;
+        height: auto;
+
+    } 
+    
+
+
+
+}
+

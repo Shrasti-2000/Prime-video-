@@ -1,0 +1,175 @@
+ 
+
+
+
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* border: 1px solid red; */
+   
+}
+nav {
+    background-color: black;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    font-weight: 500;
+    font-family: "Lexend Giga", serif;
+
+
+}
+#logo{
+     width:150px;
+    font-size:20px;
+    font-weight: 700px;
+}
+.nav-links{
+    width: 60%;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.nav-options{
+    
+    width: 30%;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav-links li:hover{
+    background-color: white;
+    color: black;
+}
+.nav-links li{
+    width: 100px;
+    padding: 10px;
+    border-radius: 5px;
+
+
+}
+.nav-options li img{
+    width: 50px;
+}
+#logo:hover{
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+.join-btn{
+    width: 120px;
+    height: 40px;
+    border-radius: 5px;
+    background-color:#1a98FFCC;
+    color: white;
+    font-size: medium;
+}
+#second-nav{
+    display: none;
+}
+.main{
+    
+    width: 100%;
+    height: 90vh;
+    background-position: center;
+    background-size: cover;
+    background-image: url("./MLP.jpg");
+}
+.content{
+    padding: 50px;
+    width: 46%;
+    height:60%;
+    color: white;
+    /* box-shadow: 5px 5px 100px 60px black; */
+}
+.content h1{
+    /* padding:20px; */
+    font-size: 44px;
+    width: 90%;
+    
+   
+}
+.content p{
+    width:90%;
+    font-size: 20px;
+    margin-block: 40px;
+    line-height: 1.5;
+}
+.content button{
+    width: 50%;
+    height:60px;
+    font-size:20px;
+    border-radius: 10px;
+}
+.content button:hover{
+    background-color: rgb(174, 174, 155);
+}
+.main2{
+    width: 100%;
+    height: 100vh;
+    background-image: url(./TVOD_MLP_Right.jpg);
+    
+
+}
+.main2 button{
+    width: 25%;
+
+}
+.last-con{
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    padding-top: 50px;
+}
+.text-sec{
+    width: 50%;
+    height: auto;
+    color: white;
+    /* display: block; */
+}
+.text-sec h1{
+    padding: 40px;
+    font-size: 50px;
+    
+}
+.text-sec p{
+    font-size: 22px;
+    width: 730px;
+ padding-left: 50px;
+
+}
+.image-sec{
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.box{
+    height: 30%;
+    width: 30%;
+    
+   
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+}
+.box img{
+    height: 100%;
+    width: 100%;
+    /* object-fit: cover; */
+    border-radius: 10px;
+}
+
+
+
+
+
